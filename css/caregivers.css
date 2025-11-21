@@ -1,0 +1,365 @@
+/* ============================================
+   CAREGIVERS PAGE - Professional & Modern Design
+   ============================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* Hero Section */
+.caregivers-hero {
+    background: linear-gradient(135deg, #2c7873 0%, #009b77 100%);
+    color: white;
+    padding: 140px 0 100px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.caregivers-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,30 L100,100 L0,100 Z" fill="rgba(255,255,255,0.1)"/></svg>') top center / 100% 100px no-repeat;
+    pointer-events: none;
+}
+
+.hero-content h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    margin: 0 0 1rem;
+    line-height: 1.1;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    opacity: 0.95;
+}
+
+/* Quick Search Bar - Glassmorphism Style */
+.quick-search {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.search-input-group {
+    display: flex;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 60px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.input-with-icon {
+    position: relative;
+    flex: 1;
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 1.2rem;
+    z-index: 2;
+}
+
+.search-input {
+    width: 100%;
+    padding: 1.4rem 1.5rem 1.4rem 4rem;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.search-input::placeholder {
+    color: rgba(255,255,255,0.8);
+}
+
+.search-input:focus {
+    outline: none;
+}
+
+.search-button {
+    background: #fff;
+    color: #2c7873;
+    border: none;
+    padding: 0 3rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.search-button:hover {
+    background: #f1f1f1;
+    transform: scale(1.05);
+}
+
+/* Main Layout */
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.caregivers-layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+    align-items: start;
+}
+
+/* Filters Sidebar */
+.filters-sidebar {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+    border: 1px solid #e9ecef;
+}
+
+.filters-header h3 {
+    color: #2c7873;
+    margin: 0 0 1.5rem;
+    font-size: 1.4rem;
+}
+
+.clear-filters {
+    color: #2c7873;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.clear-filters:hover {
+    text-decoration: underline;
+}
+
+.filter-section h4 {
+    margin: 1.8rem 0 1rem;
+    color: #2c3e50;
+    font-size: 1.05rem;
+}
+
+.filter-option {
+    margin: 0.8rem 0;
+    padding: 0.4rem 0;
+}
+
+.checkmark {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+}
+
+.filter-option input:checked + .checkmark {
+    background: #2c7873;
+    border-color: #2c7873;
+}
+
+.filter-option input:checked + .checkmark::after {
+    content: "✓";
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.price-input .form-control {
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.apply-filters-btn {
+    margin-top: 2rem;
+    background: #2c7873;
+    color: white;
+    padding: 1rem;
+    border-radius: 12px;
+    font-weight: 700;
+    width: 100%;
+}
+
+.apply-filters-btn:hover {
+    background: #009b77;
+}
+
+/* Caregivers Grid */
+.caregivers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 2rem;
+}
+
+.caregiver-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.caregiver-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(44,120,115,0.15);
+}
+
+.card-header {
+    padding: 1.5rem 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.caregiver-avatar {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #2c7873, #009b77);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    box-shadow: 0 5px 15px rgba(44,120,115,0.3);
+}
+
+.badge.featured {
+    background: linear-gradient(135deg, #ffeaa7, #fdcb6e);
+    color: #d35400;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.caregiver-name {
+    font-size: 1.4rem;
+    margin: 1rem 1.5rem 0.5rem;
+    font-weight: 700;
+}
+
+.caregiver-rating .stars {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+}
+
+.rating-value {
+    font-weight: bold;
+    margin-left: 0.5rem;
+}
+
+.caregiver-specialization,
+.caregiver-experience,
+.caregiver-location {
+    margin: 0.8rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: #555;
+}
+
+.caregiver-specialization {
+    background: #e8f5f3;
+    padding: 0.5rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+.card-footer {
+    padding: 1.5rem;
+    background: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.caregiver-price {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #2c7873;
+}
+
+.btn-view-profile {
+    background: #2c7873;
+    color: white;
+    padding: 0.9rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-view-profile:hover {
+    background: #009b77;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(44,120,115,0.3);
+}
+
+.btn-message {
+    background: #6c757d;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.3rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .caregivers-layout {
+        grid-template-columns: 1fr;
+    }
+    .filters-sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .caregivers-hero {
+        padding: 120px 0 80px;
+    }
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+    .search-input-group {
+        flex-direction: column;
+    }
+    .search-button {
+        border-radius: 0 0 60px 60px;
+    }
+}
